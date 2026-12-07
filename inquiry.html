@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Send an Inquiry — Rudra Agro Engineer</title>
+  <meta name="description" content="Send an inquiry to Rudra Agro Engineer — tell us your tractor model and requirement and we'll help you find or build the right distance gear, disc plate or tyre.">
+  <meta property="og:title" content="Send an Inquiry — Rudra Agro Engineer">
+  <meta property="og:description" content="Tell us your tractor model and requirement — we'll help you find or build the right fit.">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon-32.png" sizes="32x32">
+  <link rel="icon" href="assets/images/icon-512.png" sizes="512x512">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.webp" alt="Rudra Agro Engineer logo">
+        <span class="brand-name">
+          <span class="en">Rudra Agro</span>
+          <small>Engineer</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="index.html#products" data-i18n="nav.products">Products</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact Us</a></li>
+          <li><a href="inquiry.html" data-i18n="nav.inquiry">Inquiry</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <select class="lang-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="hi">हिंदी</option>
+          <option value="gu">ગુજરાતી</option>
+        </select>
+        <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+    <ul>
+      <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+      <li><a href="index.html#products" data-i18n="nav.products">Products</a></li>
+      <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Contact Us</a></li>
+      <li><a href="inquiry.html" data-i18n="nav.inquiry">Inquiry</a></li>
+    </ul>
+    <div class="mobile-actions">
+      <a class="btn btn-whatsapp btn-block" href="https://wa.me/918200401480" target="_blank" rel="noopener" data-i18n="common.whatsapp">Chat on WhatsApp</a>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html" data-i18n="nav.home">Home</a> / <span data-i18n="nav.inquiry">Inquiry</span></p>
+        <h1 data-i18n="inquiry.heading">Send an Inquiry</h1>
+        <p data-i18n="inquiry.subheading">Fill in your details and requirement — submitting this form opens a pre-filled WhatsApp message to our team. No account or sign-up needed.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="form-card">
+          <p class="form-note" data-i18n="inquiry.note">This is a static website with no backend — &ldquo;Submit Inquiry&rdquo; opens WhatsApp with your details pre-filled so you can send it directly to Rudra Agro Engineer.</p>
+
+          <form id="inquiry-form" novalidate>
+            <div class="field">
+              <label for="full-name" data-i18n="inquiry.labels.fullName">Full Name</label>
+              <input type="text" id="full-name" name="full-name" autocomplete="name" data-i18n-placeholder="inquiry.placeholders.fullName" placeholder="Your full name">
+              <p class="error-msg"></p>
+            </div>
+
+            <div class="field">
+              <label for="mobile" data-i18n="inquiry.labels.mobile">Mobile Number</label>
+              <input type="tel" id="mobile" name="mobile" autocomplete="tel" data-i18n-placeholder="inquiry.placeholders.mobile" placeholder="10-digit mobile number">
+              <p class="error-msg"></p>
+            </div>
+
+            <div class="field">
+              <label for="email" data-i18n="inquiry.labels.email">Email Address (optional)</label>
+              <input type="email" id="email" name="email" autocomplete="email" data-i18n-placeholder="inquiry.placeholders.email" placeholder="you@example.com">
+              <p class="error-msg"></p>
+            </div>
+
+            <div class="field">
+              <label for="product" data-i18n="inquiry.labels.product">Product Interested In</label>
+              <select id="product" name="product">
+                <option value="" disabled selected data-i18n="inquiry.labels.productPlaceholder">Select a product</option>
+              </select>
+              <p class="error-msg"></p>
+            </div>
+
+            <div class="field">
+              <label for="tractor-model" data-i18n="inquiry.labels.tractorModel">Tractor Model (optional)</label>
+              <input type="text" id="tractor-model" name="tractor-model" autocomplete="off" data-i18n-placeholder="inquiry.placeholders.tractorModel" placeholder="e.g. Swaraj 744 FE">
+            </div>
+
+            <div class="field">
+              <label for="message" data-i18n="inquiry.labels.message">Requirement / Message</label>
+              <textarea id="message" name="message" data-i18n-placeholder="inquiry.placeholders.message" placeholder="Tell us your wheel track requirement, quantity, or any custom need…"></textarea>
+              <p class="error-msg"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" data-i18n="inquiry.submit">Submit Inquiry</button>
+          </form>
+
+          <div class="form-success" id="form-success">
+            <h3 data-i18n="inquiry.successTitle">Opening WhatsApp…</h3>
+            <p data-i18n="inquiry.successBody">Your inquiry details are ready. If WhatsApp didn't open automatically, tap the button below.</p>
+            <a class="btn btn-whatsapp" id="form-success-link" target="_blank" rel="noopener" data-i18n="common.whatsapp">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img src="assets/images/logo.webp" alt="">
+          <strong>Rudra Agro Engineer</strong>
+        </div>
+        <p data-i18n="footer.tagline">Truly Agriculturer</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.quickLinksHeading">Quick Links</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="index.html#products" data-i18n="nav.products">Products</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.contactHeading">Contact</h4>
+        <ul>
+          <li>Rajkot, Gujarat, India</li>
+          <li><a href="tel:+918200401480">+91 82004 01480</a></li>
+          <li><a href="mailto:info@rudraagroengineer.com">info@rudraagroengineer.com</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.languageHeading">Language</h4>
+        <div class="footer-lang-buttons">
+          <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang-btn="hi">HI</button>
+          <button type="button" data-lang-btn="gu">GU</button>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span id="year"></span> Rudra Agro Engineer. <span data-i18n="footer.rights">All rights reserved.</span></span>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/918200401480" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.12-2.9-6.98A9.82 9.82 0 0 0 12.04 2zm0 1.67c2.19 0 4.25.85 5.8 2.4a8.18 8.18 0 0 1 2.4 5.83c0 4.54-3.7 8.23-8.24 8.23a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.17 8.17 0 0 1-1.26-4.37c0-4.54 3.7-8.23 8.24-8.23zm-4.53 4.6c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.16 1.7 2.72 4.19 3.71 2.07.82 2.49.66 2.94.62.45-.04 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.46-.28-.24-.12-1.46-.72-1.69-.8-.23-.08-.4-.12-.56.12-.17.24-.64.8-.78.97-.14.16-.29.18-.53.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.56-1.37-.78-1.87-.2-.48-.41-.42-.56-.42z"/></svg>
+  </a>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/inquiry.js"></script>
+</body>
+</html>

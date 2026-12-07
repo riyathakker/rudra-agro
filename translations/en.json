@@ -1,0 +1,160 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "inquiry": "Inquiry"
+  },
+  "common": {
+    "enquireNow": "Enquire Now",
+    "viewDetails": "View Details",
+    "close": "Close",
+    "learnMore": "Learn More",
+    "whatsapp": "Chat on WhatsApp",
+    "callNow": "Call Now",
+    "specifications": "Specifications",
+    "applications": "Applications"
+  },
+  "hero": {
+    "titleLine1": "Built for",
+    "titleLine2": "Stronger Fields",
+    "subtitle": "High-quality tractor attachments engineered for modern agriculture.",
+    "ctaProducts": "Explore Products",
+    "ctaInquiry": "Send an Inquiry"
+  },
+  "products": {
+    "heading": "Our Products",
+    "subheading": "Precision-engineered distance gears, disc plates and tyres for every tractor and field condition.",
+    "items": {
+      "pto-shaft-gears": {
+        "name": "PTO Shaft Distance Gears",
+        "short": "Adjust wheel track up to 3 feet in 1\" steps.",
+        "description": "Fitted on the PTO shaft, these distance gears let you widen or narrow the wheel track of any mini or big tractor, including Swaraj, in single-inch steps up to 3 feet — matched to your crop row spacing.",
+        "specs": [
+          { "label": "Diameter", "value": "42 MM – 75 MM" },
+          { "label": "Length", "value": "8\" – 18\"" },
+          { "label": "Adjustment range", "value": "Up to 3 feet, in 1\" steps" }
+        ]
+      },
+      "square-shaft-gears": {
+        "name": "Square Shaft Distance Gears",
+        "short": "Narrow or widen track up to 3 feet.",
+        "description": "Built for square-shaft axles, these distance gears let you narrow or widen the wheel track of any tractor, including Swaraj, by up to 3 feet according to your crop.",
+        "specs": [
+          { "label": "Thickness", "value": "38 MM – 50 MM" },
+          { "label": "Length", "value": "6\" – 18\"" },
+          { "label": "Adjustment range", "value": "Up to 3 feet" }
+        ]
+      },
+      "disc-distance-gears": {
+        "name": "Disc Distance Gears",
+        "short": "Custom-built in seamless pipe or solid shaft.",
+        "description": "Made from high-pressure seamless pipe or solid shaft, these distance gears are custom-built to your requirement for any mini tractor, big tractor or Swaraj — from 4\" up to 28\" length.",
+        "specs": [
+          { "label": "Material", "value": "High-pressure seamless pipe or solid shaft" },
+          { "label": "Length", "value": "4\" – 28\" (custom-built)" },
+          { "label": "Fitment", "value": "Any mini, big or Swaraj tractor" }
+        ]
+      },
+      "disc-plates": {
+        "name": "Disc Plates",
+        "short": "Fine-tune track width from 1/2\" to 8\".",
+        "description": "Fix distance plates let you set and fine-tune the wheel track of any tractor from half an inch up to 8 inches.",
+        "specs": [
+          { "label": "Adjustment range", "value": "1/2\" – 8\"" },
+          { "label": "Fitment", "value": "Any tractor" }
+        ]
+      },
+      "air-tyres": {
+        "name": "Air Tyres",
+        "short": "Pneumatic rear tyres in 8 sizes.",
+        "description": "Pneumatic (air-filled) rear tyres available in multiple sizes, fitted in place of the rear wheels on mini or big tractors of any make — ideal for inter-cultivation and pesticide spraying in groundnut, cotton, soybean, maize, potato, gram and garlic crops.",
+        "specs": [
+          { "label": "Available sizes", "value": "120/90-25, 5-38, 5-48, 4.5-30, 8.3-32, 8.3-36, 9.5-38, 9.5-42" },
+          { "label": "Fitment", "value": "Rear wheel position, any make of tractor" }
+        ]
+      },
+      "solid-tyres": {
+        "name": "Solid Tyres",
+        "short": "Puncture-proof rear tyres in 8 sizes.",
+        "description": "Solid (airless, puncture-proof) rear tyres available in multiple sizes, fitted in place of the rear wheels on mini or big tractors of any make — ideal for inter-cultivation and pesticide spraying in groundnut, cotton, soybean, maize, potato, gram and garlic crops.",
+        "specs": [
+          { "label": "Available sizes", "value": "650x80, 970x100, 1300x100, 1300x125, 1800x100, 1800x125, 1600x100, 2100x100" },
+          { "label": "Fitment", "value": "Rear wheel position, any make of tractor" }
+        ]
+      }
+    }
+  },
+  "aboutPreview": {
+    "heading": "Engineering Excellence for Agriculture",
+    "body": "Every Rudra Agro Engineer product is manufactured using modern machinery — CNC, VMC CNC, hobbing and MIG welding — so each part is designed to match your tractor's exact geometry and horsepower.",
+    "point1": "Precision CNC & VMC CNC manufacturing",
+    "point2": "Gear hobbing and MIG-welded construction",
+    "point3": "Custom-built to your tractor's geometry and HP",
+    "point4": "Compatible with mini and big tractors of any make, including Swaraj",
+    "cta": "Learn More About Us"
+  },
+  "contactPreview": {
+    "heading": "Get in Touch",
+    "addressLabel": "Location",
+    "location": "Rajkot, Gujarat, India",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email"
+  },
+  "footer": {
+    "tagline": "Truly Agriculturer",
+    "quickLinksHeading": "Quick Links",
+    "contactHeading": "Contact",
+    "languageHeading": "Language",
+    "followHeading": "Follow Us",
+    "rights": "All rights reserved."
+  },
+  "about": {
+    "metaTitle": "About Us",
+    "heading": "About Rudra Agro Engineer",
+    "intro": "Rudra Agro Engineer, based in Rajkot, Gujarat, manufactures distance gears, disc plates and tractor tyres for mini and big tractors — including Swaraj — so every farmer can match wheel track to crop row spacing.",
+    "manufacturingHeading": "Manufacturing Capabilities",
+    "manufacturingBody": "Our products are built using modern machinery, with every part designed around your tractor's geometry and horsepower rather than a one-size-fits-all approach.",
+    "technologyHeading": "Technology We Use",
+    "tech": {
+      "cnc": { "name": "CNC", "desc": "Computer-controlled precision machining for consistent, accurate parts." },
+      "vmc": { "name": "VMC CNC", "desc": "Vertical machining centres for complex, high-precision components." },
+      "hobbing": { "name": "Gear Hobbing", "desc": "Precision gear-cutting for smooth, durable distance gears." },
+      "mig": { "name": "MIG Welding", "desc": "Strong, consistent welds built to handle field conditions." }
+    },
+    "qualityHeading": "Quality & Customisation",
+    "qualityBody": "Every distance gear, disc plate and tyre is designed around your tractor's geometry and HP, so wheel track adjustment fits your specific make and model — from mini tractors to big tractors and Swaraj.",
+    "applicationsHeading": "Built for Modern Agriculture",
+    "applicationsBody": "Our attachments help adjust wheel track for row-crop spacing and support inter-cultivation and pesticide spraying across crops such as groundnut, cotton, soybean, maize, potato, gram and garlic.",
+    "ctaHeading": "Have a Requirement?",
+    "ctaBody": "Tell us your tractor model and we'll help you find the right attachment.",
+    "cta": "Send an Inquiry"
+  },
+  "inquiry": {
+    "heading": "Send an Inquiry",
+    "formHeading": "We're Here to Help",
+    "labels": {
+      "fullName": "Full Name",
+      "mobile": "Mobile Number",
+      "product": "Product Interested In",
+      "productPlaceholder": "Select a product",
+      "message": "Requirement / Message"
+    },
+    "placeholders": {
+      "fullName": "Your full name",
+      "mobile": "10-digit mobile number",
+      "message": "Tell us your wheel track requirement, quantity, or any custom need…"
+    },
+    "validation": {
+      "nameRequired": "Please enter your full name.",
+      "mobileRequired": "Please enter your mobile number.",
+      "mobileInvalid": "Please enter a valid 10-digit mobile number.",
+      "productRequired": "Please select a product.",
+      "messageRequired": "Please describe your requirement."
+    },
+    "submit": "Submit Inquiry",
+    "successTitle": "Opening WhatsApp…",
+    "successBody": "Your inquiry details are ready. If WhatsApp didn't open automatically, tap the button below."
+  }
+}
